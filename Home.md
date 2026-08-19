@@ -8,7 +8,6 @@ Bienvenido a la wiki oficial de **RongonLang Launcher**, un lanzador personaliza
 | --- | --- |
 | [[Instalación para jugadores]] | Cómo instalar y ejecutar el launcher por primera vez |
 | [[Uso del launcher]] | Iniciar sesión, configurar RAM, Play y actualizar mods |
-| [[Conectarse al servidor]] | Cómo el launcher te mete en el servidor RongoLand |
 | [[Especificaciones mínimas y perfil Lite]] | Cómo jugar en PCs de bajos recursos |
 | [[Perfil High]] | Ajustes para sacarle partido a una GPU dedicada |
 | [[Cómo funciona el launcher]] | Qué hace el launcher al pulsar Play y sus características |
