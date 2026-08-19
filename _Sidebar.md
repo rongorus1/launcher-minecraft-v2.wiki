@@ -3,7 +3,6 @@
 - [[Home]]
 - [[Instalación para jugadores]]
 - [[Uso del launcher]]
-- [[Conectarse al servidor]]
 - [[Especificaciones mínimas y perfil Lite]]
 - [[Perfil High]]
 - [[Cómo funciona el launcher]]
