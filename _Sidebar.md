@@ -3,6 +3,7 @@
 - [[Home]]
 - [[Instalación para jugadores]]
 - [[Uso del launcher]]
+- [[Especificaciones mínimas y perfil Lite]]
 - [[Solución de problemas]]
 - [[FAQ]]
 
