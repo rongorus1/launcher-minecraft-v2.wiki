@@ -4,6 +4,7 @@
 - [[Instalación para jugadores]]
 - [[Uso del launcher]]
 - [[Especificaciones mínimas y perfil Lite]]
+- [[Perfil High]]
 - [[Solución de problemas]]
 - [[FAQ]]
 

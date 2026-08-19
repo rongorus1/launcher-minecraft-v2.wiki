@@ -9,6 +9,7 @@ Bienvenido a la wiki oficial de **RongonLang Launcher**, un lanzador personaliza
 | [[Instalación para jugadores]] | Cómo instalar y ejecutar el launcher por primera vez |
 | [[Uso del launcher]] | Iniciar sesión, configurar RAM, Play y actualizar mods |
 | [[Especificaciones mínimas y perfil Lite]] | Cómo jugar en PCs de bajos recursos |
+| [[Perfil High]] | Ajustes para sacarle partido a una GPU dedicada |
 | [[Solución de problemas]] | Errores comunes y cómo resolverlos |
 | [[FAQ]] | Preguntas frecuentes |
 | [[Estructura del proyecto]] | Organización del código (para desarrolladores) |
