@@ -1,6 +1,6 @@
 # RongoLand en PC bajo: specs mínimas y perfil "Lite"
 
-RongoLand corre en PCs de bajos recursos. Si tienes una laptop de la familia o una PC con 8 GB de RAM, igual puedes entrar y disfrutar los 119 mods del pack.
+RongoLand corre en PCs de bajos recursos. Si tienes una laptop de la familia o una PC con 8 GB de RAM, igual puedes entrar y disfrutar los 124 mods del pack.
 
 ## Hardware mínimo recomendado
 
