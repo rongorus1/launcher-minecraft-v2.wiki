@@ -13,7 +13,7 @@ Solo deberías hacerlo si descargaste el archivo desde el **enlace oficial** (Re
 ## Qué comprobar antes de ejecutar
 
 - Descarga **solo** desde el enlace oficial (Release/Discord).
-- El archivo de reparto pesa **~1.36 GB** (`RongonLang Launcher.zip`).
+- El paquete de reparto pesa **~884 MB** (`RongonLang.Launcher.zip`, con el juego preinstalado) y el modpack **~483 MB** (`Rongoland.rar`).
 - La carpeta completa (`RongonLang Launcher\` + `_internal\`) es el launcher; no lo separes.
 
 ## No hay virus

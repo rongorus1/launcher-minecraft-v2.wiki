@@ -22,7 +22,7 @@ Para el **archivo único de reparto**:
 python comprimir_paquete.py
 ```
 
-Genera `RongonLang Launcher.zip` (~1.36 GB) con el zip del juego sin comprimir dentro (extracción rápida).
+Genera `RongonLang Launcher.zip` (~884 MB) con el zip del juego sin comprimir dentro (extracción rápida) y **sin** el modpack (se entrega aparte). Al subirlo a la Release, GitHub muestra el nombre como `RongonLang.Launcher.zip` (convierte los espacios en puntos).
 
 ## Publicar una actualización
 
